@@ -1,0 +1,13 @@
+use 91r;
+create table users(username varchar(30),gender char(1),feedback text);
+show tables;
+desc users;
+insert into users values('Sindhu','F','She is a Sql Developer');
+select * from users;
+insert into users values('Sai','M','he is a manager of Seed Technology');
+insert into users values('SaiKiran','M','he is TL of Seed Technology');
+insert into users values('Ammu','F','she is a Student');
+select * from users;
+update users set username='kanna' where feedback='he is a manager of Seed Technology';
+delete from users where username='kanna';
+update users set username="Saikiran" where feedback='he is TL of Seed Technology';
